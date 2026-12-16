@@ -26,9 +26,6 @@ persist.bluetooth.firmware.selection=BCM.hcd
 ro.frameworks.camera2.extension.service=com.google.android.apps.camera.services.extensions.service.CameraExtensions
 ro.vendor.camera.extensions.package=com.google.android.apps.camera.services
 
-# Cutout
-ro.support_hide_display_cutout=true
-
 # Device family
 ro.build.device_family=O6R4B9
 
