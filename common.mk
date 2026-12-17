@@ -324,13 +324,12 @@ PRODUCT_PACKAGES += \
     GlanceableHubConfigOverlay \
     GlanceableHubSettingsConfigOverlay \
     GlanceableHubSysuiConfigOverlay \
-    GoogleConfigOverlay \
+    GoogleConfigOverlayGs101 \
     GooglePermissionControllerSafetyCenterOverlay \
     PixelConfigOverlay2019 \
     PixelConfigOverlay2021 \
-    PixelConfigOverlayCommon \
+    PixelConfigOverlayCommonGs101 \
     PixelConnectivityOverlay2022_midyear \
-    PixelNfcOverlayCommon \
     PixelNfcOverlayGs101 \
     PixelTetheringOverlay2021 \
     PixelWifiOverlay2022_midyear \
