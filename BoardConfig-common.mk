@@ -22,9 +22,12 @@ TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a53
 
 BOARD_BOOTCONFIG += \
     androidboot.load_modules_parallel=true \
-    androidboot.boot_devices=14700000.ufs
+    androidboot.boot_devices=14700000.ufs \
+    androidboot.wait_for_udc=true
 
 BOARD_KERNEL_CMDLINE += \
+    workqueue.power_efficient=1 \
+    f2fs.num_compress_pages=128 \
     fips140.load_sequential=1 \
     exynos_mfc.load_sequential=1 \
     exynos_drm.load_sequential=1 \
@@ -32,9 +35,6 @@ BOARD_KERNEL_CMDLINE += \
     g2d.load_sequential=1 \
     disable_dma32=on \
     dyndbg=\"func alloc_contig_dump_pages +p\" \
-    earlycon=exynos4210,0x10A00000 \
-    console=ttySAC0,115200 \
-    androidboot.console=ttySAC0 \
     printk.devkmsg=on \
     cma_sysfs.experimental=Y \
     rcupdate.rcu_expedited=1 \
@@ -45,7 +45,7 @@ BOARD_KERNEL_CMDLINE += \
     rodata=on \
     at24.write_timeout=100 \
     log_buf_len=1024K \
-    android_arch_task_struct_size=512
+    android_arch_task_struct_size=784
 
 TARGET_NO_BOOTLOADER := true
 BOARD_PREBUILT_BOOTIMAGE := $(wildcard $(TARGET_KERNEL_DIR)/boot.img)
